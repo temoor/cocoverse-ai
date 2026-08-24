@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CocoVerse AI</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .app {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 260px;
+            background: #202123;
+            color: white;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .new-chat {
+            background: #343541;
+            border: 1px solid #565869;
+            color: white;
+            padding: 12px;
+            border-radius: 7px;
+            cursor: pointer;
+            text-align: left;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .new-chat:hover {
+            background: #444654;
+        }
+
+        .history-title {
+            color: #aaa;
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+
+        .chat-item {
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-bottom: 4px;
+            font-size: 14px;
+        }
+
+        .chat-item:hover {
+            background: #343541;
+        }
+
+        .bottom {
+            margin-top: auto;
+            border-top: 1px solid #444;
+            padding-top: 15px;
+        }
+
+        .bottom div {
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        .bottom div:hover {
+            background: #343541;
+        }
+
+        /* CHAT */
+        .chat-area {
+            flex: 1;
+            height: 100vh;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* MOBILE */
+        @media (max-width: 700px) {
+            .sidebar {
+                width: 210px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            🤖 CocoVerse AI
+        </div>
+
+        <button class="new-chat" onclick="newChat()">
+            ＋ New Chat
+        </button>
+
+        <div class="history-title">
+            CHAT HISTORY
+        </div>
+
+        <div class="chat-item">
+            💬 New conversation
+        </div>
+
+        <div class="chat-item">
+            💬 Previous chat
+        </div>
+
+        <div class="chat-item">
+            💬 AI questions
+        </div>
+
+        <div class="bottom">
+            <div>⚙ Settings</div>
+            <div>👤 Account</div>
+        </div>
+
+    </aside>
+
+    <main class="chat-area">
+
+        <iframe
+            src="https://cloud.flowiseai.com/chatbot/63ad7eed-ec8f-40dc-8acf-7f8da15d1b6a">
+        </iframe>
+
+    </main>
+
+</div>
+
+<script>
+function newChat() {
+    location.reload();
+}
+</script>
+
+</body>
+</html>
